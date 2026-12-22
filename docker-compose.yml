@@ -1,0 +1,61 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: aero-mosquitto
+    restart: unless-stopped
+    ports:
+      - "1884:1883"
+    volumes:
+      - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+
+  influxdb:
+    image: influxdb:2.7
+    container_name: aero-influxdb
+    restart: unless-stopped
+    ports:
+      - "8087:8086"
+    environment:
+      - DOCKER_INFLUXDB_INIT_MODE=setup
+      - DOCKER_INFLUXDB_INIT_USERNAME=admin
+      - DOCKER_INFLUXDB_INIT_PASSWORD=adminpassword123
+      - DOCKER_INFLUXDB_INIT_ORG=polinela
+      - DOCKER_INFLUXDB_INIT_BUCKET=aeroprotect
+      - DOCKER_INFLUXDB_INIT_ADMIN_TOKEN=aero-local-token-25782072
+    volumes:
+      - ./influxdb_data:/var/lib/influxdb2
+      - ./influxdb_config:/etc/influxdb2
+
+  nodered:
+    image: nodered/node-red:latest
+    container_name: aero-nodered
+    restart: unless-stopped
+    ports:
+      - "1881:1880"
+    environment:
+      - TZ=Asia/Jakarta
+    volumes:
+      - ./nodered_data:/data
+    depends_on:
+      - mosquitto
+      - influxdb
+
+  web:
+    image: php:8.2-apache
+    container_name: aero-web
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    environment:
+      - INFLUX_URL=http://influxdb:8086
+      - INFLUX_ORG=polinela
+      - INFLUX_BUCKET=aeroprotect
+      - INFLUX_TOKEN=eGxlNHU3sX5kGzxejQOhV8iW3TFCCSoR862VZQRYjlnsPcC3N85xFb_hDjtRK9tBQIEL9TaCu_pO1IAVrEwLPA==
+      - MQTT_HOST=mosquitto
+      - MQTT_PORT=1883
+    volumes:
+      - ./www:/var/www/html
+    depends_on:
+      - influxdb
+      - mosquitto

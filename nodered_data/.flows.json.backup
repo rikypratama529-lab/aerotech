@@ -1,0 +1,117 @@
+[
+    {
+        "id": "82f86532ee700990",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "mqtt_broker_local",
+        "type": "mqtt-broker",
+        "name": "Local Mosquitto",
+        "broker": "mosquitto",
+        "port": "1883",
+        "clientid": "nodered-aeroprotect",
+        "keepalive": "60",
+        "cleansession": true
+    },
+    {
+        "id": "influx_cfg_local",
+        "type": "influxdb",
+        "hostname": "influxdb",
+        "port": "8086",
+        "protocol": "http",
+        "database": "aeroprotect",
+        "name": "InfluxDB Local v2",
+        "usetls": false,
+        "influxdbVersion": "2.0",
+        "url": "http://influxdb:8086",
+        "timeout": "10",
+        "rejectUnauthorized": false
+    },
+    {
+        "id": "6a176c0754aa1333",
+        "type": "influxdb",
+        "hostname": "127.0.0.1",
+        "port": 8086,
+        "protocol": "http",
+        "database": "database",
+        "name": "",
+        "usetls": false,
+        "tls": "",
+        "influxdbVersion": "2.0",
+        "url": "http://influxdb:8086",
+        "timeout": 10,
+        "rejectUnauthorized": true
+    },
+    {
+        "id": "mqtt_in_data",
+        "type": "mqtt in",
+        "z": "82f86532ee700990",
+        "name": "AEROPROTECT Data",
+        "topic": "polinela/udara/aeroprotect/data",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker_local",
+        "inputs": 0,
+        "x": 260,
+        "y": 320,
+        "wires": [
+            [
+                "fn_prep_influx"
+            ]
+        ]
+    },
+    {
+        "id": "fn_prep_influx",
+        "type": "function",
+        "z": "82f86532ee700990",
+        "name": "Format Measurement Influx",
+        "func": "const p = msg.payload || {};\nmsg.measurement = 'aeroprotect_air';\nmsg.payload = [\n  {\n    aqi: Number(p.aqi ?? 0),\n    mq135_raw: Number(p.mq135_raw ?? 0),\n    pm25: Number(p.pm25 ?? 0),\n    suhu: Number(p.suhu ?? 0),\n    kelembapan: Number(p.kelembapan ?? 0),\n    level: Number(p.level ?? 0),\n    kipas: p.kipas ? 1 : 0,\n    ispa_warning: p.ispa_warning ? 1 : 0\n  },\n  {\n    device: 'aeroprotect',\n    status: String(p.status ?? 'BAIK'),\n    mode: String(p.mode ?? 'otomatis')\n  }\n];\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 320,
+        "wires": [
+            [
+                "influx_out_aero",
+                "debug_aero"
+            ]
+        ]
+    },
+    {
+        "id": "debug_aero",
+        "type": "debug",
+        "z": "82f86532ee700990",
+        "name": "Cek Payload",
+        "active": true,
+        "tosidebar": true,
+        "x": 780,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "influx_out_aero",
+        "type": "influxdb out",
+        "z": "82f86532ee700990",
+        "influxdb": "6a176c0754aa1333",
+        "name": "Write aeroprotect_air",
+        "measurement": "aeroprotect_air",
+        "precision": "ms",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "ms",
+        "retentionPolicyV18Flux": "",
+        "org": "polinela",
+        "bucket": "aeroprotect",
+        "x": 790,
+        "y": 290,
+        "wires": []
+    }
+]

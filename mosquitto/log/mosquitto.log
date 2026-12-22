@@ -1,0 +1,249 @@
+1797838642: mosquitto version 2.1.4 starting
+1797838642: Config loaded from /mosquitto/config/mosquitto.conf.
+1797838642: Bridge support available.
+1797838642: Persistence support available.
+1797838642: TLS support available.
+1797838642: TLS-PSK support available.
+1797838642: Websockets support available.
+1797838642: Opening ipv4 listen socket on port 1883.
+1797838642: Opening ipv6 listen socket on port 1883.
+1797838642: mosquitto version 2.1.4 running
+1797838762: New connection from 172.24.0.5:57348 on port 1883.
+1797838762: Client 172.24.0.5 [172.24.0.5:57348] disconnected: connection closed by client.
+1797839322: New connection from 172.24.0.4:39634 on port 1883.
+1797839322: New client connected from 172.24.0.4:39634 as nodered-aeroprotect (p4, c1, k60).
+1797839897: New connection from 172.24.0.1:33580 on port 1883.
+1797839897: New client connected from 172.24.0.1:33580 as aeroprotect-c17b8ac8 (p4, c1, k30).
+1797839925: New connection from 172.24.0.1:55094 on port 1883.
+1797839925: New connection from 172.24.0.1:55092 on port 1883.
+1797839925: Protocol error from 172.24.0.1:55092: First packet not CONNECT (47).
+1797839925: Client 172.24.0.1 [172.24.0.1:55092] disconnected: protocol error.
+1797839926: Protocol error from 172.24.0.1:55094: First packet not CONNECT (47).
+1797839926: Client 172.24.0.1 [172.24.0.1:55094] disconnected: protocol error.
+1797839926: New connection from 172.24.0.1:55108 on port 1883.
+1797839926: Protocol error from 172.24.0.1:55108: First packet not CONNECT (47).
+1797839926: Client 172.24.0.1 [172.24.0.1:55108] disconnected: protocol error.
+1797839926: New connection from 172.24.0.1:55118 on port 1883.
+1797839926: Protocol error from 172.24.0.1:55118: First packet not CONNECT (47).
+1797839926: Client 172.24.0.1 [172.24.0.1:55118] disconnected: protocol error.
+1797839932: New connection from 172.24.0.1:43596 on port 1883.
+1797839932: New connection from 172.24.0.1:43612 on port 1883.
+1797839932: Protocol error from 172.24.0.1:43596: First packet not CONNECT (47).
+1797839932: Client 172.24.0.1 [172.24.0.1:43596] disconnected: protocol error.
+1797839962: Client 172.24.0.1 [172.24.0.1:43612] disconnected: exceeded timeout.
+1797840257: New connection from 172.24.0.5:47160 on port 1883.
+1797840257: Client 172.24.0.5 [172.24.0.5:47160] disconnected: connection closed by client.
+1797840257: New connection from 172.24.0.5:47162 on port 1883.
+1797840257: Client 172.24.0.5 [172.24.0.5:47162] disconnected: connection closed by client.
+1797840406: Client nodered-aeroprotect [172.24.0.4:39634] disconnected.
+1797840406: New connection from 172.24.0.4:36916 on port 1883.
+1797840406: New client connected from 172.24.0.4:36916 as nodered-aeroprotect (p4, c1, k60).
+1797840443: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1797840625: New connection from 172.24.0.5:50532 on port 1883.
+1797840625: Client 172.24.0.5 [172.24.0.5:50532] disconnected: connection closed by client.
+1797840626: New connection from 172.24.0.5:50546 on port 1883.
+1797840626: Client 172.24.0.5 [172.24.0.5:50546] disconnected: connection closed by client.
+1797840911: New connection from 172.24.0.5:52644 on port 1883.
+1797840911: Client 172.24.0.5 [172.24.0.5:52644] disconnected: connection closed by client.
+1797840912: New connection from 172.24.0.5:52654 on port 1883.
+1797840912: Client 172.24.0.5 [172.24.0.5:52654] disconnected: connection closed by client.
+1797840913: New connection from 172.24.0.5:52670 on port 1883.
+1797840913: Client 172.24.0.5 [172.24.0.5:52670] disconnected: connection closed by client.
+1797840915: New connection from 172.24.0.5:52684 on port 1883.
+1797840915: Client 172.24.0.5 [172.24.0.5:52684] disconnected: connection closed by client.
+1797842244: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1797843406: New connection from 172.24.0.1:50538 on port 1883.
+1797843406: Client aeroprotect-c17b8ac8 [172.24.0.1:33580] disconnected: session taken over.
+1797843406: New client connected from 172.24.0.1:50538 as aeroprotect-c17b8ac8 (p4, c1, k30).
+1797844044: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1797844204: New connection from 172.24.0.1:59966 on port 1883.
+1797844204: Client aeroprotect-c17b8ac8 [172.24.0.1:50538] disconnected: session taken over.
+1797844204: New client connected from 172.24.0.1:59966 as aeroprotect-c17b8ac8 (p4, c1, k30).
+1797845319: Client aeroprotect-c17b8ac8 [172.24.0.1:59966] disconnected: exceeded timeout.
+1797845622: New connection from 172.24.0.1:41128 on port 1883.
+1797845622: New client connected from 172.24.0.1:41128 as aeroprotect-c17b8ac8 (p4, c1, k30).
+1797845845: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1797847427: Client aeroprotect-c17b8ac8 [172.24.0.1:41128] disconnected: exceeded timeout.
+1797847646: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1797851616: Client nodered-aeroprotect [172.24.0.4:36916] disconnected.
+1797851618: mosquitto version 2.1.4 terminating
+1797851618: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1797877858: mosquitto version 2.1.4 starting
+1797877858: Config loaded from /mosquitto/config/mosquitto.conf.
+1797877858: Bridge support available.
+1797877858: Persistence support available.
+1797877858: TLS support available.
+1797877858: TLS-PSK support available.
+1797877858: Websockets support available.
+1797877858: Opening ipv4 listen socket on port 1883.
+1797877858: Opening ipv6 listen socket on port 1883.
+1797877858: mosquitto version 2.1.4 running
+1797877863: New connection from 172.24.0.4:41362 on port 1883.
+1797877863: New client connected from 172.24.0.4:41362 as nodered-aeroprotect (p4, c1, k60).
+1797878011: New connection from 172.24.0.1:37614 on port 1883.
+1797878011: Protocol error from 172.24.0.1:37614: First packet not CONNECT (47).
+1797878011: Client 172.24.0.1 [172.24.0.1:37614] disconnected: protocol error.
+1797878011: New connection from 172.24.0.1:37622 on port 1883.
+1797878011: Protocol error from 172.24.0.1:37622: First packet not CONNECT (47).
+1797878011: Client 172.24.0.1 [172.24.0.1:37622] disconnected: protocol error.
+1797878012: New connection from 172.24.0.1:37630 on port 1883.
+1797878012: Protocol error from 172.24.0.1:37630: First packet not CONNECT (47).
+1797878012: Client 172.24.0.1 [172.24.0.1:37630] disconnected: protocol error.
+1797878012: New connection from 172.24.0.1:37636 on port 1883.
+1797878012: Protocol error from 172.24.0.1:37636: First packet not CONNECT (47).
+1797878012: Client 172.24.0.1 [172.24.0.1:37636] disconnected: protocol error.
+1797878012: New connection from 172.24.0.1:37642 on port 1883.
+1797878012: Protocol error from 172.24.0.1:37642: First packet not CONNECT (47).
+1797878012: Client 172.24.0.1 [172.24.0.1:37642] disconnected: protocol error.
+1797878128: New connection from 172.24.0.1:52732 on port 1883.
+1797878128: New client connected from 172.24.0.1:52732 as aeroprotect-c17b8ac8 (p4, c1, k30).
+1797878165: New connection from 172.24.0.1:52418 on port 1883.
+1797878165: Protocol error from 172.24.0.1:52418: First packet not CONNECT (47).
+1797878165: Client 172.24.0.1 [172.24.0.1:52418] disconnected: protocol error.
+1797878165: New connection from 172.24.0.1:52434 on port 1883.
+1797878165: Protocol error from 172.24.0.1:52434: First packet not CONNECT (47).
+1797878165: Client 172.24.0.1 [172.24.0.1:52434] disconnected: protocol error.
+1797878166: New connection from 172.24.0.1:52442 on port 1883.
+1797878166: Protocol error from 172.24.0.1:52442: First packet not CONNECT (47).
+1797878166: Client 172.24.0.1 [172.24.0.1:52442] disconnected: protocol error.
+1797878167: New connection from 172.24.0.1:52456 on port 1883.
+1797878167: Protocol error from 172.24.0.1:52456: First packet not CONNECT (47).
+1797878167: Client 172.24.0.1 [172.24.0.1:52456] disconnected: protocol error.
+1797878167: New connection from 172.24.0.1:52462 on port 1883.
+1797878167: Protocol error from 172.24.0.1:52462: First packet not CONNECT (47).
+1797878167: Client 172.24.0.1 [172.24.0.1:52462] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52474 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52474: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52474] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52486 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52486: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52486] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52498 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52498: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52498] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52506 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52506: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52506] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52522 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52522: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52522] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52536 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52536: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52536] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52546 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52546: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52546] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52554 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52554: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52554] disconnected: protocol error.
+1797878168: New connection from 172.24.0.1:52568 on port 1883.
+1797878168: Protocol error from 172.24.0.1:52568: First packet not CONNECT (47).
+1797878168: Client 172.24.0.1 [172.24.0.1:52568] disconnected: protocol error.
+1797878206: New connection from 172.24.0.5:60936 on port 1883.
+1797878206: Client 172.24.0.5 [172.24.0.5:60936] disconnected: connection closed by client.
+1797878207: New connection from 172.24.0.5:60946 on port 1883.
+1797878207: Client 172.24.0.5 [172.24.0.5:60946] disconnected: connection closed by client.
+1797878208: New connection from 172.24.0.5:60950 on port 1883.
+1797878208: Client 172.24.0.5 [172.24.0.5:60950] disconnected: connection closed by client.
+1797878216: New connection from 172.24.0.5:53510 on port 1883.
+1797878216: Client 172.24.0.5 [172.24.0.5:53510] disconnected: connection closed by client.
+1797878216: New connection from 172.24.0.5:53522 on port 1883.
+1797878216: Client 172.24.0.5 [172.24.0.5:53522] disconnected: connection closed by client.
+1797878217: New connection from 172.24.0.5:53534 on port 1883.
+1797878217: Client 172.24.0.5 [172.24.0.5:53534] disconnected: connection closed by client.
+1797878218: New connection from 172.24.0.5:53546 on port 1883.
+1797878218: Client 172.24.0.5 [172.24.0.5:53546] disconnected: connection closed by client.
+1797878219: New connection from 172.24.0.5:42630 on port 1883.
+1797878219: Client 172.24.0.5 [172.24.0.5:42630] disconnected: connection closed by client.
+1797879658: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1797879983: Client aeroprotect-c17b8ac8 [172.24.0.1:52732] disconnected: exceeded timeout.
+1797880274: New connection from 172.24.0.5:37804 on port 1883.
+1797880274: Client 172.24.0.5 [172.24.0.5:37804] disconnected: connection closed by client.
+1797880274: New connection from 172.24.0.5:37808 on port 1883.
+1797880274: Client 172.24.0.5 [172.24.0.5:37808] disconnected: connection closed by client.
+1797880274: New connection from 172.24.0.5:37824 on port 1883.
+1797880274: Client 172.24.0.5 [172.24.0.5:37824] disconnected: connection closed by client.
+1797880275: New connection from 172.24.0.5:37832 on port 1883.
+1797880275: Client 172.24.0.5 [172.24.0.5:37832] disconnected: connection closed by client.
+1797880275: New connection from 172.24.0.5:37840 on port 1883.
+1797880275: Client 172.24.0.5 [172.24.0.5:37840] disconnected: connection closed by client.
+1797880275: New connection from 172.24.0.5:37852 on port 1883.
+1797880275: Client 172.24.0.5 [172.24.0.5:37852] disconnected: connection closed by client.
+1797880277: New connection from 172.24.0.5:37860 on port 1883.
+1797880277: Client 172.24.0.5 [172.24.0.5:37860] disconnected: connection closed by client.
+1797880277: New connection from 172.24.0.5:37872 on port 1883.
+1797880277: Client 172.24.0.5 [172.24.0.5:37872] disconnected: connection closed by client.
+1797880278: New connection from 172.24.0.5:37874 on port 1883.
+1797880278: Client 172.24.0.5 [172.24.0.5:37874] disconnected: connection closed by client.
+1797880280: New connection from 172.24.0.5:56908 on port 1883.
+1797880280: Client 172.24.0.5 [172.24.0.5:56908] disconnected: connection closed by client.
+1797880280: New connection from 172.24.0.5:56914 on port 1883.
+1797880280: Client 172.24.0.5 [172.24.0.5:56914] disconnected: connection closed by client.
+1797880280: New connection from 172.24.0.5:56928 on port 1883.
+1797880280: Client 172.24.0.5 [172.24.0.5:56928] disconnected: connection closed by client.
+1797880294: New connection from 172.24.0.1:45290 on port 1883.
+1797880294: Protocol error from 172.24.0.1:45290: First packet not CONNECT (47).
+1797880294: Client 172.24.0.1 [172.24.0.1:45290] disconnected: protocol error.
+1797880294: New connection from 172.24.0.1:45292 on port 1883.
+1797880294: Protocol error from 172.24.0.1:45292: First packet not CONNECT (47).
+1797880294: Client 172.24.0.1 [172.24.0.1:45292] disconnected: protocol error.
+1797880294: New connection from 172.24.0.1:45294 on port 1883.
+1797880294: Protocol error from 172.24.0.1:45294: First packet not CONNECT (47).
+1797880294: Client 172.24.0.1 [172.24.0.1:45294] disconnected: protocol error.
+1797880983: Client nodered-aeroprotect [172.24.0.4:41362] disconnected.
+1797880984: mosquitto version 2.1.4 terminating
+1797880984: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1797957971: mosquitto version 2.1.4 starting
+1797957971: Config loaded from /mosquitto/config/mosquitto.conf.
+1797957971: Bridge support available.
+1797957971: Persistence support available.
+1797957971: TLS support available.
+1797957971: TLS-PSK support available.
+1797957971: Websockets support available.
+1797957971: Opening ipv4 listen socket on port 1883.
+1797957971: Opening ipv6 listen socket on port 1883.
+1797957971: mosquitto version 2.1.4 running
+1797957973: New connection from 172.24.0.5:33492 on port 1883.
+1797957973: New client connected from 172.24.0.5:33492 as nodered-aeroprotect (p4, c1, k60).
+1797958109: New connection from 172.24.0.4:47300 on port 1883.
+1797958109: Client 172.24.0.4 [172.24.0.4:47300] disconnected: connection closed by client.
+1797958109: New connection from 172.24.0.4:47310 on port 1883.
+1797958109: Client 172.24.0.4 [172.24.0.4:47310] disconnected: connection closed by client.
+1797958109: New connection from 172.24.0.4:47314 on port 1883.
+1797958109: Client 172.24.0.4 [172.24.0.4:47314] disconnected: connection closed by client.
+1797958110: New connection from 172.24.0.4:44816 on port 1883.
+1797958110: Client 172.24.0.4 [172.24.0.4:44816] disconnected: connection closed by client.
+1797958110: New connection from 172.24.0.4:44830 on port 1883.
+1797958110: Client 172.24.0.4 [172.24.0.4:44830] disconnected: connection closed by client.
+1797958111: New connection from 172.24.0.4:44844 on port 1883.
+1797958111: Client 172.24.0.4 [172.24.0.4:44844] disconnected: connection closed by client.
+1797958111: New connection from 172.24.0.4:44846 on port 1883.
+1797958111: Client 172.24.0.4 [172.24.0.4:44846] disconnected: connection closed by client.
+1797958112: New connection from 172.24.0.4:44862 on port 1883.
+1797958112: Client 172.24.0.4 [172.24.0.4:44862] disconnected: connection closed by client.
+1797958113: New connection from 172.24.0.4:44868 on port 1883.
+1797958113: Client 172.24.0.4 [172.24.0.4:44868] disconnected: connection closed by client.
+1797958113: New connection from 172.24.0.4:44876 on port 1883.
+1797958113: Client 172.24.0.4 [172.24.0.4:44876] disconnected: connection closed by client.
+1797958114: New connection from 172.24.0.4:44886 on port 1883.
+1797958114: Client 172.24.0.4 [172.24.0.4:44886] disconnected: connection closed by client.
+1797958114: New connection from 172.24.0.4:44888 on port 1883.
+1797958114: Client 172.24.0.4 [172.24.0.4:44888] disconnected: connection closed by client.
+1797958114: New connection from 172.24.0.4:44898 on port 1883.
+1797958114: Client 172.24.0.4 [172.24.0.4:44898] disconnected: connection closed by client.
+1797958115: New connection from 172.24.0.4:44912 on port 1883.
+1797958115: Client 172.24.0.4 [172.24.0.4:44912] disconnected: connection closed by client.
+1797958115: New connection from 172.24.0.4:44922 on port 1883.
+1797958115: Client 172.24.0.4 [172.24.0.4:44922] disconnected: connection closed by client.
+1797958116: New connection from 172.24.0.4:44928 on port 1883.
+1797958116: Client 172.24.0.4 [172.24.0.4:44928] disconnected: connection closed by client.
+1797958117: New connection from 172.24.0.4:44944 on port 1883.
+1797958117: Client 172.24.0.4 [172.24.0.4:44944] disconnected: connection closed by client.
+1797958117: New connection from 172.24.0.4:44954 on port 1883.
+1797958117: Client 172.24.0.4 [172.24.0.4:44954] disconnected: connection closed by client.
+1797958118: New connection from 172.24.0.4:44968 on port 1883.
+1797958118: Client 172.24.0.4 [172.24.0.4:44968] disconnected: connection closed by client.
+1797958186: New connection from 172.24.0.4:36350 on port 1883.
+1797958186: Client 172.24.0.4 [172.24.0.4:36350] disconnected: connection closed by client.
+1797958186: New connection from 172.24.0.4:36362 on port 1883.
+1797958186: Client 172.24.0.4 [172.24.0.4:36362] disconnected: connection closed by client.
