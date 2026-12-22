@@ -1,7 +1,10 @@
 <?php
 header('Content-Type: application/json; charset=utf-8');
 $range = $_GET['range'] ?? '1h';
-if (!in_array($range, ['15m', '1h', '6h', '24h'], true)) $range = '1h';
+// Range => sampling window, about 60 points per chart.
+$windows = ['15m' => '15s', '1h' => '1m', '6h' => '6m', '24h' => '24m'];
+if (!is_string($range) || !isset($windows[$range])) $range = '1h';
+$every = $windows[$range];
 
 $url = getenv('INFLUX_URL') . '/api/v2/query?org=' . urlencode(getenv('INFLUX_ORG'));
 $token = getenv('INFLUX_TOKEN');
@@ -11,9 +14,11 @@ $flux = <<<FLUX
 from(bucket: "{$bucket}")
   |> range(start: -{$range})
   |> filter(fn: (r) => r._measurement == "aeroprotect_air")
+  |> window(every: {$every})
+  |> last()
   |> pivot(rowKey:["_time"], columnKey: ["_field"], valueColumn: "_value")
+  |> group()
   |> sort(columns: ["_time"], desc: false)
-  |> limit(n: 60)
 FLUX;
 
 $ch = curl_init($url);
@@ -32,12 +37,13 @@ $csv = curl_exec($ch);
 $code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 curl_close($ch);
 
-if ($code !== 200 || !$csv) {
-  echo json_encode(['ok' => false, 'rows' => []]);
+if ($code !== 200 || $csv === false) {
+  http_response_code(502);
+  echo json_encode(['ok' => false, 'rows' => [], 'error' => 'InfluxDB tidak dapat dibaca']);
   exit;
 }
 
-$lines = array_values(array_filter(explode("\n", trim($csv))));
+$lines = array_values(array_filter(preg_split('/\r?\n/', trim($csv))));
 $header = null;
 $rows = [];
 foreach ($lines as $line) {

@@ -21,11 +21,20 @@ if (!$fp) {
   echo json_encode(['ok' => false, 'error' => 'MQTT broker tidak terjangkau']);
   exit;
 }
-$enc = function($s){ return chr(($s >> 8) & 0xFF) . chr($s & 0xFF) . $s; };
+stream_set_timeout($fp, 3);
+// MQTT string: 2-byte big-endian length, then the text.
+$enc = fn(string $s): string => pack('n', strlen($s)) . $s;
 $vh = $enc('MQTT') . chr(4) . chr(2) . chr(0) . chr(30);
 $cid = 'php-ctrl-' . bin2hex(random_bytes(3));
 fwrite($fp, chr(0x10) . chr(strlen($vh) + 2 + strlen($cid)) . $vh . $enc($cid));
-fread($fp, 4);
+// CONNACK: 20 02 <flags> <return code>, return code 0 = accepted.
+$ack = (string)stream_get_contents($fp, 4);
+if (strlen($ack) !== 4 || $ack[0] !== "\x20" || $ack[3] !== "\x00") {
+  fclose($fp);
+  http_response_code(502);
+  echo json_encode(['ok' => false, 'error' => 'MQTT broker menolak koneksi']);
+  exit;
+}
 $pay = $enc($topic) . $value;
 fwrite($fp, chr(0x30) . chr(strlen($pay)) . $pay);
 fwrite($fp, chr(0xE0) . chr(0x00));
