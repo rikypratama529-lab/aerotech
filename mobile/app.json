@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "AEROPROTECT",
+    "slug": "aeroprotect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aeroprotect.mobile",
+      "infoPlist": {
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true },
+        "NSLocalNetworkUsageDescription": "Aplikasi membaca data alat AEROPROTECT di jaringan WiFi yang sama."
+      }
+    },
+    "android": {
+      "package": "com.aeroprotect.mobile"
+    },
+    "plugins": [
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }]
+    ]
+  }
+}
